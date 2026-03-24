@@ -6,7 +6,7 @@ Este proyecto analiza un sistema de soporte técnico utilizando un dataset de m�
 
 El objetivo es identificar problemas de saturación, backlog, tiempos de respuesta y cumplimiento de SLA.
 
----
+
 
 ## 🎯 Objetivos
 
@@ -15,7 +15,6 @@ El objetivo es identificar problemas de saturación, backlog, tiempos de respues
 - Medir el cumplimiento de SLA
 - Detectar cuellos de botella
 
----
 
 ## 🛠️ Herramientas
 
@@ -23,7 +22,6 @@ El objetivo es identificar problemas de saturación, backlog, tiempos de respues
 - Power BI
 - DAX
 
----
 
 ## 📊 Dashboard
 
@@ -37,7 +35,6 @@ El objetivo es identificar problemas de saturación, backlog, tiempos de respues
 👉 Insight:
 El sistema presenta saturación operativa y alto incumplimiento de SLA.
 
----
 
 ### 🔵 Eficiencia Operativa
 
@@ -48,7 +45,6 @@ El sistema presenta saturación operativa y alto incumplimiento de SLA.
 👉 Insight:
 No existe priorización en el sistema.
 
----
 
 ## 🔍 Hallazgos
 
@@ -57,7 +53,6 @@ No existe priorización en el sistema.
 - Tiempos elevados (~120h)
 - Falta de priorización
 
----
 
 ## 💡 Recomendaciones
 
@@ -65,7 +60,6 @@ No existe priorización en el sistema.
 - Automatizar tareas
 - Optimizar recursos
 
----
 
 ## 📁 Dataset
 
