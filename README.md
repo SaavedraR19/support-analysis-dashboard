@@ -1,6 +1,6 @@
-# 📊 Análisis de Saturación en Soporte Técnico
+# Análisis de Saturación en Soporte Técnico
 
-## 📌 Descripción
+##  Descripción
 
 Este proyecto analiza un sistema de soporte técnico utilizando un dataset de más de 200.000 tickets.
 
@@ -8,7 +8,7 @@ El objetivo es identificar problemas de saturación, backlog, tiempos de respues
 
 
 
-## 🎯 Objetivos
+##  Objetivos
 
 - Analizar la evolución del backlog
 - Evaluar tiempos de respuesta y resolución
@@ -16,37 +16,37 @@ El objetivo es identificar problemas de saturación, backlog, tiempos de respues
 - Detectar cuellos de botella
 
 
-## 🛠️ Herramientas
+##  Herramientas
 
 - Python (Pandas)
 - Power BI
 - DAX
 
 
-## 📊 Dashboard
+##  Dashboard
 
-### 🟢 Saturación y Backlog
+###  Saturación y Backlog
 
 - Total de tickets
 - Tiempo promedio de resolución
 - Backlog actual
 - % SLA incumplido
 
-👉 Insight:
+Insight:
 El sistema presenta saturación operativa y alto incumplimiento de SLA.
 
 
-### 🔵 Eficiencia Operativa
+###  Eficiencia Operativa
 
 - Tiempo por prioridad
 - Tiempo por canal
 - Tiempo por complejidad
 
-👉 Insight:
+ Insight:
 No existe priorización en el sistema.
 
 
-## 🔍 Hallazgos
+##  Hallazgos
 
 - Backlog persistente
 - 50% de incumplimiento de SLA
@@ -54,13 +54,13 @@ No existe priorización en el sistema.
 - Falta de priorización
 
 
-## 💡 Recomendaciones
+##  Recomendaciones
 
 - Priorizar tickets por urgencia
 - Automatizar tareas
 - Optimizar recursos
 
 
-## 📁 Dataset
+##  Dataset
 
 Customer Support Tickets Dataset (Kaggle)
